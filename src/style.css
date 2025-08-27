@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Стили для советской тематики */
+.soviet-header {
+  background: linear-gradient(135deg, #dc2626 0%, #991b1b 100%);
+  color: white;
+}
+
+.soviet-card {
+  border: 2px solid #dc2626;
+  background: #fef2f2;
+}
+
+.soviet-button {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.soviet-button:hover {
+  background: #991b1b;
+}
+
+.soviet-button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
